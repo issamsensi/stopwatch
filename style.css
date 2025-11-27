@@ -1,0 +1,63 @@
+body{
+    background: url(night.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+}
+#clock-container{
+    width: 100%;
+}
+#container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#clock{
+    font-family: monospace;
+    font-size: 4.5rem;
+    color: white;
+    font-weight: bold;
+    backdrop-filter: blur(5px);
+    width: 100%;
+    text-align: center;
+    background-color: hsla(0, 0%, 51%, 0.1);
+}
+#buttons{
+    text-align: center;
+
+}
+.buttons{
+    width: auto;
+    height: auto;
+    padding: 10px 15px;
+    margin: 10px 5px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 22px;
+    color: white;
+    border-radius: 5px;
+    border: 1px solid white;
+}
+#stop{
+    display: none;
+    background-color: red;
+}
+#start{
+    background-color: green;
+}
+#restart{
+    background-color: blue;
+    display: none;
+}
+#stop:hover{
+    background-color: rgb(238, 68, 68);
+}
+#start:hover{
+    background-color: rgb(24, 145, 24);
+}
+#restart:hover{
+    background-color: rgb(57, 57, 250);
+}
