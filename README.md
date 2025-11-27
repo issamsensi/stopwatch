@@ -5,6 +5,9 @@ Welcome to **Stopwatch** — a digital stopwatch demonstrating timer control and
 ## 🚀 Project Overview
 This project provides a simple stopwatch UI with start, stop/resume, and reset features. It demonstrates time formatting and interval control in JavaScript.
 
+## 🌐 Live Demo
+[View Demo](https://issamsensi.github.io/stopwatch/)
+
 ## 🌟 Features
 - Start, stop, and restart the stopwatch
 - Displays minutes, seconds and centiseconds
